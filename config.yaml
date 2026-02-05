@@ -15,9 +15,9 @@ training:
   force_weight: 50.0
   ema_decay: 0.9
   grad_clip: 1.0
-  wandb_project: "260119LJ-Potential-Fitting"
+  wandb_project: "260121LJ-Potential-Fitting"
   wandb_name: "Train-With-Test-Eval"
-  device: "cpu"   
+  device: "gpu"   
 
 # 文件路径
 data:
